@@ -1,0 +1,17 @@
+.navbar-items {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.navbar-link {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 6px 12px;
+}
+
+.navbar-link:hover {
+  background: #555;
+  border-radius: 4px;
+}
